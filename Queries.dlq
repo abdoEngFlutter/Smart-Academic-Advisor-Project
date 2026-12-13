@@ -1,0 +1,27 @@
+SMART ACADEMIC ADVISOR - DL QUERY SET
+Use these class expressions in Protégé's DL Query tab (Manchester-style syntax).
+Run the reasoner first and enable inferred results in the DL Query tab if available.
+
+Q1. Which students are eligible for Programming II?
+Expression:
+EligibleForProgrammingII
+Expected individuals:
+Student_Alice, Student_Sara
+
+Q2. Which students have completed Programming I?
+Expression:
+Student and (hasCompletedCourse some ProgrammingI)
+Expected individuals:
+Student_Alice, Student_Sara
+
+Q3. Which courses have a prerequisite?
+Expression:
+Course and (hasPrerequisite some Course)
+Expected individuals:
+Programming_II
+
+Q4. Which individuals are students?
+Expression:
+Student
+Expected individuals:
+Student_Alice, Student_Sara, Student_Omar
